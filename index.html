@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Chalet, Holidays for All | Dunbar</title>
+<meta name="description" content="A purpose-built accessible chalet on a working farm near Dunbar, East Lothian. Hosted by Kay.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Atkinson+Hyperlegible:wght@400;700&family=Space+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F2ECDD;--panel:#E4DCC5;--ink:#232620;--ink-soft:#585B4E;
+  --dusk:#23343B;--dusk-deep:#162026;--sea:#4C7A8C;--sea-deep:#345867;--field:#6B8256;--gold:#B5872F;
+  --edge:rgba(35,38,32,.16);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Atkinson Hyperlegible',system-ui,sans-serif;--mono:'Space Mono',ui-monospace,monospace;
+  --gutter:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box;}html{scroll-behavior:smooth;}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+:is(section,main)[id]{scroll-margin-top:84px;}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.68;-webkit-font-smoothing:antialiased;overflow-x:clip;}
+img{max-width:100%;display:block;}a{color:inherit;}button{font:inherit;}
+:focus-visible{outline:3px solid var(--dusk-deep);outline-offset:3px;}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.008em;line-height:1.12;margin:0;color:var(--ink);}
+.section--dark h1,.section--dark h2,.section--dark h3{color:var(--sand);}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--sea-deep);margin:0 0 16px;}
+.eyebrow--light{color:#9FC4D4;}
+
+.site-header{position:sticky;top:0;z-index:60;background:rgba(242,236,221,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge);}
+.header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;min-height:72px;padding:0 var(--gutter);}
+.wordmark{font-family:var(--display);font-weight:700;font-size:18px;text-decoration:none;color:var(--ink);white-space:nowrap;}
+.header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+.icon-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--edge);color:var(--ink);text-decoration:none;flex-shrink:0;}
+.icon-link svg{width:17px;height:17px;}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:13px 24px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;min-height:44px;font-family:var(--body);}
+.btn-primary{background:var(--dusk-deep);color:var(--sand);}
+.btn-primary:hover{background:var(--sea);}
+
+.demo-flag{background:var(--dusk-deep);color:var(--sand);font-family:var(--mono);font-size:10.5px;text-align:center;padding:7px 16px;line-height:1.45;}
+.demo-flag strong{color:#9FC4D4;}
+
+.hero{padding:60px var(--gutter) 20px;text-align:center;}
+.hero h1{font-size:clamp(28px,4.8vw,46px);max-width:20ch;margin:0 auto;}
+.hero p.lede{font-size:18px;color:var(--ink-soft);max-width:52ch;margin:20px auto 32px;}
+
+/* low sightline window signature device */
+.sightline-wrap{max-width:640px;margin:0 auto;}
+.sightline{position:relative;height:180px;border:1px solid var(--edge);overflow:hidden;background:linear-gradient(180deg,#BFD9E2 0%,#8FB9C9 42%,var(--sea) 60%,var(--sea-deep) 100%);}
+.sightline .land{position:absolute;left:0;right:0;bottom:0;height:34%;background:var(--field);clip-path:polygon(0 40%,15% 20%,32% 55%,50% 10%,68% 45%,85% 15%,100% 35%,100% 100%,0 100%);opacity:0;animation:rise2 .6s ease-out .1s forwards;}
+.sightline .rock{position:absolute;bottom:34%;width:26px;height:20px;background:#4A5A55;border-radius:50% 50% 40% 40%;opacity:0;animation:rise2 .5s ease-out .35s forwards;}
+.sightline .rock1{left:58%;}
+.sightline .rock2{left:74%;width:16px;height:12px;}
+@keyframes rise2{to{opacity:1;}}
+@media(prefers-reduced-motion:reduce){.sightline .land,.sightline .rock{opacity:1;animation:none;}}
+.sightline-caption{font-family:var(--mono);font-size:12px;color:var(--ink-soft);margin-top:14px;text-align:center;}
+
+.section{padding:60px var(--gutter);}
+.section--dark{background:var(--dusk-deep);}
+.section-head{max-width:60ch;margin:0 auto 32px;text-align:center;}
+.section-head h2{font-size:clamp(24px,3.4vw,34px);}
+.section-head p{font-size:16px;color:var(--ink-soft);margin-top:12px;}
+.section--dark .section-head p{color:rgba(242,236,221,.78);}
+.stat-row{display:flex;flex-wrap:wrap;gap:1px;background:rgba(242,236,221,.16);border:1px solid rgba(242,236,221,.16);max-width:680px;margin:0 auto;}
+.stat-item{background:var(--dusk-deep);padding:20px 18px;flex:1 1 180px;}
+.stat-item b{display:block;font-family:var(--display);font-size:22px;color:#9FC4D4;margin-bottom:6px;}
+.stat-item span{font-size:13.5px;color:rgba(242,236,221,.85);}
+
+.feature-grid{display:grid;gap:1px;background:var(--edge);border:1px solid var(--edge);max-width:820px;margin:0 auto;}
+@media(min-width:640px){.feature-grid{grid-template-columns:repeat(2,1fr);}}
+.feature{background:var(--sand);padding:22px 20px;}
+.feature h3{font-size:16px;margin-bottom:8px;}
+.feature p{color:var(--ink-soft);font-size:14.5px;margin:0;}
+
+.contact-section{padding:66px var(--gutter) 84px;text-align:center;}
+.contact-section h2{font-size:clamp(26px,3.8vw,38px);}
+.contact-section p.lede{color:var(--ink-soft);font-size:17px;max-width:48ch;margin:16px auto 30px;}
+.contact-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;}
+.contact-card{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--edge);padding:20px 30px;text-decoration:none;color:var(--ink);min-width:210px;min-height:44px;justify-content:center;}
+.contact-card b{font-size:15.5px;font-weight:700;}
+.contact-card span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-top:2px;}
+
+.site-footer{padding:32px var(--gutter);border-top:1px solid var(--edge);}
+.footer-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;max-width:1180px;margin:0 auto;}
+.footer-row p{font-size:13px;color:var(--ink-soft);margin:0;}
+</style>
+</head>
+<body>
+<div class="demo-flag">Unpublished concept — <strong>not affiliated with or authorised by The Chalet, Holidays for All.</strong> Rating cited is real and independently sourced — no review wording copied or invented.</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="wordmark">The Chalet · Holidays for All</a>
+    <div class="header-actions">
+      <a class="icon-link" href="tel:+447788374030" aria-label="Call 07788 374030">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a class="btn btn-primary" href="#contact">Check availability</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow" style="justify-content:center;display:flex;">The Chalet, Holidays for All · West Meikle Pinkerton Farm, Dunbar</p>
+    <h1>Built so the view doesn't depend on standing up.</h1>
+    <p class="lede">A purpose-built accessible chalet on a working farm — hosted by Kay, rated 5/5 on Euan's Guide.</p>
+    <div class="sightline-wrap">
+      <div class="sightline" role="img" aria-label="Illustration of the view from the chalet's low sightline windows, looking out over farmland to the Firth of Forth with Bass Rock and May Island visible">
+        <div class="land"></div>
+        <div class="rock rock1"></div>
+        <div class="rock rock2"></div>
+      </div>
+      <p class="sightline-caption">The view from the wet room — over the farm to the Firth of Forth, Bass Rock and May Island.</p>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="record">
+    <div class="section-head">
+      <p class="eyebrow eyebrow--light">Reviewed by people who need it to actually work</p>
+      <h2>Rated 5 out of 5 on Euan's Guide</h2>
+      <p>Euan's Guide is a UK disability-access review charity — reviews written by disabled visitors and their families.</p>
+    </div>
+    <div class="stat-row">
+      <div class="stat-item"><b>5 / 5</b><span>Euan's Guide, disability access reviews</span></div>
+      <div class="stat-item"><b>2017</b><span>Open since</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section-head">
+      <p class="eyebrow">Built for it, not adapted for it</p>
+      <h2>What's actually different here</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><h3>Ceiling track hoist</h3><p>Runs from the master bedroom straight into the ensuite wet room.</p></div>
+      <div class="feature"><h3>Lowered kitchen</h3><p>Worktop, oven and microwave set at wheelchair-accessible height, with removable units below.</p></div>
+      <div class="feature"><h3>Step-free entrances</h3><p>Two step-free entrances into the chalet.</p></div>
+      <div class="feature"><h3>On a working farm</h3><p>Guests are welcome to visit the animals in the farm sheds.</p></div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <p class="eyebrow" style="justify-content:center;display:flex;">Get in touch</p>
+    <h2>Check availability with Kay</h2>
+    <p class="lede">Call or email to check dates and talk through what you need.</p>
+    <div class="contact-cards">
+      <a class="contact-card" href="mailto:thechaletdunbar@yahoo.com"><b>thechaletdunbar@yahoo.com</b><span>Email</span></a>
+      <a class="contact-card" href="tel:+447788374030"><b>07788 374030</b><span>Call</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-row">
+    <p>Concept design — unpublished demonstration, not a live website.</p>
+    <span>Built by Longshore Studio</span>
+  </div>
+</footer>
+</body>
+</html>
